@@ -19,9 +19,6 @@ let package = Package(
       name: "Algorithms",
       targets: ["Algorithms"])
   ],
-  dependencies: [
-    .package(url: "https://github.com/apple/swift-numerics.git", from: "1.0.0")
-  ],
   targets: [
     .target(name: "Algorithms"),
     .testTarget(
